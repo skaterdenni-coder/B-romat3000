@@ -1,5 +1,5 @@
 # <img width="500" height="500" alt="Logo" src="./Logo.jpeg" />
- Bäromat3000
+ Bäromat3500
 
 ![Release](https://img.shields.io/badge/Hardware-LaserCut%20%26%203D%20Print-orange)
 ![Arduino](https://img.shields.io/badge/Microcontroller-Arduino%20Uno%20R4%20WiFi-00979D?logo=arduino)
@@ -8,7 +8,7 @@
 
 Ein automatisierter, lasergeschnittener Mini-Süßigkeiten-Vending-Automat aus Holz für die perfekte Gummibärchen-Ausgabe! 
 
-Gesteuert wird das System über einen **Arduino Uno R4 WiFi** im eigenständigen Access-Point-Modus. Jedes Smartphone oder Tablet verbindet sich direkt mit dem Automaten und bedient ihn über eine integrierte Web-Oberfläche – inklusive Multi-Fach-Auswahl, Not-Aus und einem interaktiven Audio-Synthesizer für die offizielle Bäromat-Hymne!
+Gesteuert wird das System über einen **Arduino Uno R4 WiFi** im eigenständigen Access-Point-Modus. Jedes Smartphone oder Tablet verbindet sich direkt mit dem Automaten und bedient ihn über eine integrierte Web-Oberfläche .inklusive Multi-Fach-Auswahl, Not-Aus und einem interaktiven Audio-Synthesizer für die offizielle Bäromat-Hymne!
 
 ---
 
