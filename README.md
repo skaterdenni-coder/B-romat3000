@@ -1,4 +1,4 @@
-# <img width="500" height="300" alt="Logo" src="https://github.com/user-attachments/assets/28bbf0ab-f6c6-4b2e-a121-9f96686c48d5" />
+# <img width="500" height="500" alt="Logo" src="./Logo.jpeg" />
  Bäromat3000
 
 ![Release](https://img.shields.io/badge/Hardware-LaserCut%20%26%203D%20Print-orange)
